@@ -47,9 +47,9 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290008/bonsai_py313-0.9.1-alpha261129-linux-x64.zip",
-      "archive_size": 171593694,
-      "archive_hash": "sha256:2e2126f29ed7c7b65a634a09e3ac0caf771f9fb335949dfaf9e9615710a076b3"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290049/bonsai_py313-0.9.1-alpha261129-linux-x64.zip",
+      "archive_size": 171594824,
+      "archive_hash": "sha256:21fde86d4e5dd51507d96f87927d7ddddaabfe76d7e83faceb9db2a375326b11"
     },
     {
       "schema_version": "1.0.0",
@@ -96,9 +96,9 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290008/bonsai_py311-0.9.1-alpha261129-linux-x64.zip",
-      "archive_size": 170952493,
-      "archive_hash": "sha256:de90d8212eb6b7c1b96cc7c4176d7be1fbbbdb33a377395b2be26d1383485743"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290049/bonsai_py311-0.9.1-alpha261129-linux-x64.zip",
+      "archive_size": 170953503,
+      "archive_hash": "sha256:13610a94fc9462606380f1e7166de84eddadcedba24767965ca9a07895599ef4"
     },
     {
       "schema_version": "1.0.0",
@@ -144,9 +144,9 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290008/bonsai_py313-0.9.1-alpha261129-macos-arm64.zip",
-      "archive_size": 142626723,
-      "archive_hash": "sha256:1a53a29b64d8df35015ffffad85e342e957ecf0492d843fcf121c0fc14edae52"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290049/bonsai_py313-0.9.1-alpha261129-macos-arm64.zip",
+      "archive_size": 142627856,
+      "archive_hash": "sha256:bd3122c3a0fa3f282327ac583f34805145a088bf30d9bdf992951b011e51daa6"
     },
     {
       "schema_version": "1.0.0",
@@ -193,9 +193,9 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290008/bonsai_py311-0.9.1-alpha261129-macos-arm64.zip",
-      "archive_size": 142637312,
-      "archive_hash": "sha256:ce1e385b75fcf275b989b66a3008e55a4e3c1e99ff9db5a127ba0ffc4ffed8f7"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290049/bonsai_py311-0.9.1-alpha261129-macos-arm64.zip",
+      "archive_size": 142638450,
+      "archive_hash": "sha256:3c6f11bc3f2916ebcb2930fdcb4c41d8082c9f6fda416bceec2880ae1d85f473"
     },
     {
       "schema_version": "1.0.0",
@@ -241,9 +241,9 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290008/bonsai_py313-0.9.1-alpha261129-windows-x64.zip",
-      "archive_size": 145714860,
-      "archive_hash": "sha256:271cc34217238f9a01b5c78ebd234cd05472466bac8f82e391a2a2a99293a0be"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290049/bonsai_py313-0.9.1-alpha261129-windows-x64.zip",
+      "archive_size": 145716149,
+      "archive_hash": "sha256:ff4a790fe4b6133454aceb3b653b64c7656baf1151f818a8024eb1b657a86bc3"
     },
     {
       "schema_version": "1.0.0",
@@ -290,9 +290,9 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290008/bonsai_py311-0.9.1-alpha261129-windows-x64.zip",
-      "archive_size": 143791572,
-      "archive_hash": "sha256:308c1da79c8f303fd4a9901370f025ecf819f18ce3d08c2c2453aa1d384bad20"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2611290049/bonsai_py311-0.9.1-alpha261129-windows-x64.zip",
+      "archive_size": 143792842,
+      "archive_hash": "sha256:bda3b07ebafc7015ec282f0ec9105bb4bf8d9a0d9b0063f6a7909e3b16b718ee"
     }
   ]
 }
