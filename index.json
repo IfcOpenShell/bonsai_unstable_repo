@@ -8,7 +8,7 @@
       "id": "bonsai",
       "name": "Bonsai",
       "tagline": "A native Building Information Model authoring platform using IFC",
-      "version": "0.9.1-alpha261211",
+      "version": "0.9.1-alpha261212",
       "type": "add-on",
       "maintainer": "Dion Moult <dion@thinkmoult.com>",
       "license": [
@@ -47,16 +47,16 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612111535/bonsai_py313-0.9.1-alpha261211-linux-x64.zip",
-      "archive_size": 171599139,
-      "archive_hash": "sha256:a67dd3f0889ccddebff535f147fe4276816154db7018db76faefe7e42a956a28"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612120832/bonsai_py313-0.9.1-alpha261212-linux-x64.zip",
+      "archive_size": 171601563,
+      "archive_hash": "sha256:5d6bd45a2de412d46ef11ba75cb947b9d194f36bb5809924f711d8b35c61a79b"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsai",
       "name": "Bonsai",
       "tagline": "A native Building Information Model authoring platform using IFC",
-      "version": "0.9.1-alpha261211",
+      "version": "0.9.1-alpha261212",
       "type": "add-on",
       "maintainer": "Dion Moult <dion@thinkmoult.com>",
       "license": [
@@ -96,16 +96,16 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612111535/bonsai_py311-0.9.1-alpha261211-linux-x64.zip",
-      "archive_size": 170957638,
-      "archive_hash": "sha256:a78ba969689768f3d6d1ab5a4fde95c814d200c7d40b2bd97b131727a9ab3ea3"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612120832/bonsai_py311-0.9.1-alpha261212-linux-x64.zip",
+      "archive_size": 170960018,
+      "archive_hash": "sha256:6a47dacee95ef88511eda6e4b3d44f62b209b7b4e8f2a3f2c58d7cddb847005b"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsai",
       "name": "Bonsai",
       "tagline": "A native Building Information Model authoring platform using IFC",
-      "version": "0.9.1-alpha261211",
+      "version": "0.9.1-alpha261212",
       "type": "add-on",
       "maintainer": "Dion Moult <dion@thinkmoult.com>",
       "license": [
@@ -145,16 +145,16 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612111535/bonsai_py311-0.9.1-alpha261211-macos-arm64.zip",
-      "archive_size": 142642650,
-      "archive_hash": "sha256:59db7db02f4deab9a57e5dbd7c29f05ec97a7b9707b95ca110fdf185f815a77a"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612120832/bonsai_py311-0.9.1-alpha261212-macos-arm64.zip",
+      "archive_size": 142645103,
+      "archive_hash": "sha256:66d7a7dbe515d5034f84891579932714be752188cb2db50104da7f7371392014"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsai",
       "name": "Bonsai",
       "tagline": "A native Building Information Model authoring platform using IFC",
-      "version": "0.9.1-alpha261211",
+      "version": "0.9.1-alpha261212",
       "type": "add-on",
       "maintainer": "Dion Moult <dion@thinkmoult.com>",
       "license": [
@@ -193,16 +193,64 @@
       "python_versions": [
         "3.13"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612111535/bonsai_py313-0.9.1-alpha261211-macos-arm64.zip",
-      "archive_size": 142632086,
-      "archive_hash": "sha256:1e9f3795b9730a19c0cf1f51c19981266aa7bd1edd96103eaeea0661ef13bb0a"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612120832/bonsai_py313-0.9.1-alpha261212-macos-arm64.zip",
+      "archive_size": 142634476,
+      "archive_hash": "sha256:971b038ed33895431001158d706be8425c09a4a15e34160b101a30375d540567"
     },
     {
       "schema_version": "1.0.0",
       "id": "bonsai",
       "name": "Bonsai",
       "tagline": "A native Building Information Model authoring platform using IFC",
-      "version": "0.9.1-alpha261211",
+      "version": "0.9.1-alpha261212",
+      "type": "add-on",
+      "maintainer": "Dion Moult <dion@thinkmoult.com>",
+      "license": [
+        "SPDX:GPL-3.0-or-later"
+      ],
+      "blender_version_min": "5.1.0",
+      "website": "https://bonsaibim.org/",
+      "permissions": {
+        "network": "Augin / Cove.Tool integration for VR and environmental analysis",
+        "files": "Load and save IFCs, IDS, BCF, etc from disk",
+        "clipboard": "Copy and paste error logs"
+      },
+      "tags": [
+        "3D View",
+        "Add Mesh",
+        "Animation",
+        "Camera",
+        "Development",
+        "Import-Export",
+        "Lighting",
+        "Material",
+        "Modeling",
+        "Mesh",
+        "Node",
+        "Object",
+        "Pipeline",
+        "Render",
+        "Scene",
+        "System",
+        "User Interface",
+        "UV"
+      ],
+      "platforms": [
+        "windows-x64"
+      ],
+      "python_versions": [
+        "3.13"
+      ],
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612120832/bonsai_py313-0.9.1-alpha261212-windows-x64.zip",
+      "archive_size": 145721124,
+      "archive_hash": "sha256:60f73bd7e1b310677d5882fe1568ae1036b9fc0e83697ca25d0c4b038ad30495"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "bonsai",
+      "name": "Bonsai",
+      "tagline": "A native Building Information Model authoring platform using IFC",
+      "version": "0.9.1-alpha261212",
       "type": "add-on",
       "maintainer": "Dion Moult <dion@thinkmoult.com>",
       "license": [
@@ -242,57 +290,9 @@
       "python_versions": [
         "3.11"
       ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612111535/bonsai_py311-0.9.1-alpha261211-windows-x64.zip",
-      "archive_size": 143797383,
-      "archive_hash": "sha256:25926d9ad66c95850f901322aa63197f860d8da327d99ec7339efa7aaa80cc98"
-    },
-    {
-      "schema_version": "1.0.0",
-      "id": "bonsai",
-      "name": "Bonsai",
-      "tagline": "A native Building Information Model authoring platform using IFC",
-      "version": "0.9.1-alpha261211",
-      "type": "add-on",
-      "maintainer": "Dion Moult <dion@thinkmoult.com>",
-      "license": [
-        "SPDX:GPL-3.0-or-later"
-      ],
-      "blender_version_min": "5.1.0",
-      "website": "https://bonsaibim.org/",
-      "permissions": {
-        "network": "Augin / Cove.Tool integration for VR and environmental analysis",
-        "files": "Load and save IFCs, IDS, BCF, etc from disk",
-        "clipboard": "Copy and paste error logs"
-      },
-      "tags": [
-        "3D View",
-        "Add Mesh",
-        "Animation",
-        "Camera",
-        "Development",
-        "Import-Export",
-        "Lighting",
-        "Material",
-        "Modeling",
-        "Mesh",
-        "Node",
-        "Object",
-        "Pipeline",
-        "Render",
-        "Scene",
-        "System",
-        "User Interface",
-        "UV"
-      ],
-      "platforms": [
-        "windows-x64"
-      ],
-      "python_versions": [
-        "3.13"
-      ],
-      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612111535/bonsai_py313-0.9.1-alpha261211-windows-x64.zip",
-      "archive_size": 145718832,
-      "archive_hash": "sha256:903ab2690946e7343073b415cfd8f542836de6705453ae7cf2cfbf618c70e167"
+      "archive_url": "https://github.com/IfcOpenShell/IfcOpenShell/releases/download/bonsai-0.9.1-alpha2612120832/bonsai_py311-0.9.1-alpha261212-windows-x64.zip",
+      "archive_size": 143799628,
+      "archive_hash": "sha256:4373ae9d9b3ed417d226b1466367b57a1ad03adba57b2aaf53212b75d629d7a8"
     }
   ]
 }
